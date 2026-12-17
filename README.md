@@ -45,3 +45,11 @@ React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Supabase and Recharts.
 ## Status
 
 Development prototype. Authentication, data access policies, traceability claims and deployment security require validation before production use.
+
+## Contribute
+
+**First task** · Check keyboard navigation and form labels across the collector and consumer dashboards. Use a development account and fictional records.
+
+[Check existing issues](https://github.com/pssecurity1233/ayurchain-trace/issues) before opening a report. Include the environment, steps to reproduce, expected result and observed result. Omit credentials, personal records and confidential findings.
+
+For a pull request, use a focused branch, describe the change and include the checks you ran. Keep unrelated formatting changes separate.
